@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Исходные файлы\Simulation">
+      <UniqueIdentifier>{1e8f0df9-224c-435f-82af-350e91db6f6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\Simulation">
+      <UniqueIdentifier>{516f4110-d28c-4b7e-bff1-bca6ab2fd107}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Visualization">
+      <UniqueIdentifier>{e4fa789f-262c-4ea7-b7b9-bc34957f1503}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\Visualization">
+      <UniqueIdentifier>{72deb0a0-df01-4771-a46d-cc137cb1a804}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Control">
+      <UniqueIdentifier>{92d01fde-9009-4dda-84a5-59a938bd83aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\Control">
+      <UniqueIdentifier>{17fb6a07-319e-4b7c-a25e-a5132b5a6e4f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="Student.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="Discipline.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="SimulationModel.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="UniversityRenderer.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundManager.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="InputPanel.cpp">
+      <Filter>Исходные файлы\Control</Filter>
+    </ClCompile>
+    <ClCompile Include="Buttons.cpp">
+      <Filter>Исходные файлы\Control</Filter>
+    </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="AnimationSystem.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="PanelRenderer.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="StatisticsRenderer.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="DisciplineRenderer.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="StudentRenderer.cpp">
+      <Filter>Исходные файлы\Visualization</Filter>
+    </ClCompile>
+    <ClCompile Include="StudentDetailsPanel.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="University.cpp">
+      <Filter>Исходные файлы\Simulation</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="University.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="Discipline.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="Student.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="RandomGenerator.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationModel.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="UniversityRenderer.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundManager.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="InputPanel.h">
+      <Filter>Файлы заголовков\Control</Filter>
+    </ClInclude>
+    <ClInclude Include="Buttons.h">
+      <Filter>Файлы заголовков\Control</Filter>
+    </ClInclude>
+    <ClInclude Include="EventSystem.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationEvents.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="Application.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="AnimationSystem.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="PanelRenderer.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="StatisticsRenderer.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="DisciplineRenderer.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="StudentRenderer.h">
+      <Filter>Файлы заголовков\Visualization</Filter>
+    </ClInclude>
+    <ClInclude Include="StudentDetailsPanel.h">
+      <Filter>Файлы заголовков\Simulation</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
